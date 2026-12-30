@@ -12,12 +12,12 @@
 <table>
   <tr>
     <td width="900">
-      <h3>Pulse · 每日 AI 简报</h3>
-      <p>每天精选 AI 资讯，用大模型阅读全文、提炼要点，再把中文简报推送到飞书。</p>
-      <p><code>Python</code> · <code>SQLite</code> · <code>LLM</code> · <code>GitHub Actions</code></p>
+      <h3>First Issue Radar · 找到第一个开源任务</h3>
+      <p>按编程语言和任务类型筛选适合新人的 GitHub Issue。动手前，先看认领留言和相关 PR，了解有没有人在做。</p>
+      <p><code>Python</code> · <code>GitHub GraphQL API</code> · <code>Nuxt 3</code> · <code>GitHub Actions</code></p>
       <p>
-        <a href="https://github.com/NeverBeforr/ai-pulse-agent">在 GitHub 查看源码 ↗</a> &nbsp;·&nbsp;
-        <a href="https://github.com/NeverBeforr/ai-pulse-agent/blob/main/docs/assets/card.png">读一期简报 ↗</a>
+        <a href="https://first-issue-radar.pages.dev/?practice=1&amp;state=recommended">在线找任务 ↗</a> &nbsp;·&nbsp;
+        <a href="https://github.com/NeverBeforr/first-issue-radar">查看源码 ↗</a>
       </p>
     </td>
   </tr>
@@ -25,9 +25,9 @@
 
 ## What I'm Exploring
 
-- **LLM 与 RAG 推理优化** · 如何在不牺牲回答质量的前提下缩短等待时间？
-- **AI Agent 与自动化工作流** · 哪些日常任务可以放心交给智能体？
-- **独立开源产品** · 能不能把解决自己小麻烦的脚本，做成别人也用得上的工具？
+- **信息聚合与推荐** · 把同一件事的多篇报道归在一起，追溯原始出处，找出今天的新进展。
+- **AI Agent 与自动化工作流** · 让智能体接手重复操作，遇到拿不准的事停下来问我，确认后再继续。
+- **独立开源产品** · 先解决自己反复遇到的小麻烦，再看看别人第一次用时卡在哪一步。
 
 ---
 
